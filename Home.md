@@ -41,3 +41,14 @@ If you've set the script to run on startup, everything should work out of the bo
 
 
 > This script only works if the GoXLR is not turned off after a profile has been loaded in Windows. The GoXLR Mini, which is powered through USB, will lose it's configuration when you reboot unless you plug it into a port that ALWAYS supplies power (even when the system is turned off or reboots).
+
+
+## [FAQ](https://github.com/GoXLR-on-Linux/goxlr-on-linux/wiki/FAQ)
+
+
+## [Common issues](https://github.com/GoXLR-on-Linux/goxlr-on-linux/wiki/Common-issues#common-issues)
+
+
+
+## Disclaimer
+This project is not in any way affiliated with TC-Hellicon. There is no official support for GoXLR (Mini) and Linux. This project, or any of its contributers cannot be held responsible for any issues you experience with your device, before or after using the scripts or documentation provided.
