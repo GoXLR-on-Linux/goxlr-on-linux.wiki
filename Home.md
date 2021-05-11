@@ -1,7 +1,9 @@
 [![Support Server](https://img.shields.io/discord/828348446775574548.svg?label=Discord&logo=Discord&colorB=7289da&style=flat)](https://discord.gg/Wbp3UxkX2j)
 
 # Table of Contents
-
+- [Installation instructions](https://github.com/GoXLR-on-Linux/goxlr-on-linux/wiki/Requirements-and-Installation-Instructions)
+- [Common issues](https://github.com/GoXLR-on-Linux/goxlr-on-linux/wiki/Common-issues)
+- [FAQ](https://github.com/GoXLR-on-Linux/goxlr-on-linux/wiki/FAQ)
 
 
 ### IMPORTANT
