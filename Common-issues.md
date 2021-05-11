@@ -12,3 +12,8 @@ Make sure you are running Kernel **5.11 or newer**.
 
 ### My channels are muted and I can't unmute them
 The buttons don't work on Linux atm, you can only unmute the channels from Windows.
+
+### No audio Playback
+There are several reasons why no audio is played. 
+1. On some Distros, you have to add a `,0` after GoXLR or GoXLRmini in the run Configuration script.
+2. [Maybe you need to reassign the multichannel duplex in pulse audio control](https://github.com/GoXLR-on-Linux/goxlr-on-linux/issues/23#issuecomment-837422625)
