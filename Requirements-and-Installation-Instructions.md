@@ -11,8 +11,12 @@ The required packages are installed during the installation
 
 ## Installation
 
-#### Download the `install.sh` script, and execute it.
-#### If you have a goxlr mini, you must run the script with the argument `MINI`.
+#### Download the `install.sh` script, and execute it:
+```
+wget https://github.com/GoXLR-on-Linux/goxlr-on-linux/raw/main/install.sh
+sudo chmod +x ./install.sh
+sudo ./install.sh
+```
 
 
 
