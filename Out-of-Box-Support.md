@@ -20,6 +20,7 @@ The `alsa-ucm-conf` package on arch / debian based distributions, the `alsa-ucm`
 1.2.6+  - Support for all channels except Sample Capture
 1.2.7   - Support for all channels
 1.2.7.1 - Currently broken, bug has been fixed but not released.
+1.2.7.2+ - Fully supported
 ```
 
 If you're currently running 1.2.7.1, you can apply the following fix manually to restore GoXLR functionality [2cc5a68](https://github.com/alsa-project/alsa-ucm-conf/commit/2cc5a68e9798bc3226e2349fad5d3faa886368c1)
