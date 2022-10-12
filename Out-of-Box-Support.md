@@ -11,6 +11,7 @@ The follow kernel versions will allow audio output on the GoXLR:
 5.17 Kernels: 5.17.13+
 5.18 Kernels: 5.18.2+
 5.19 Kernels: Fully supported except for versions 5.19.9 to 5.19.12
+6.0: Fully Supported
 ```
 
 ### Alsa UCM
