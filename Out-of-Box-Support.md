@@ -3,7 +3,7 @@ The GoXLR is beginning to see 'out of box' support under various distributions, 
 This page will detail the requirements needed for out of box support.
 
 ### Kernels
-The follow kernel versions will allow audio output on the GoXLR:
+The follow kernel versions will allow audio output on the GoXLR (check with `uname -r`):
 
 ```
 5.15 Kernels: 5.15.44+ (LTS Kernel)
