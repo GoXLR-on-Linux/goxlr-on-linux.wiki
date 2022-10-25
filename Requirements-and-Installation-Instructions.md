@@ -17,7 +17,7 @@ The required packages are installed during the installation
 These commands must be executed in the console. To do this, open the terminal, paste the following lines and press enter:
 ```
 wget https://github.com/GoXLR-on-Linux/goxlr-on-linux/raw/main/install.sh
-sudo chmod +x ./install.sh
+chmod +x ./install.sh
 ./install.sh
 ```
 
