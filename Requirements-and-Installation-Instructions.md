@@ -4,7 +4,9 @@
 Older kernels technically work, but most people experience a lot of audio stutter and skipping on older kernels.
 
 ### PulseAudio
-A lot of Linux distributions ship with PulseAudio by default.
+PulseAudio is being phased out of a lot of distributions (in favour of Pipewire), but is a requirement for this script. Do not run this script if you're on a Pipewire based system.
+
+To check, run `pactl info | grep 'Server Name'`, if the output reads `PulseAudio (on PipeWire x.xx.xx)`, do not run this script.
 
 ### JACK2 and pulseaudio-module-jack
 The required packages are installed during the installation
@@ -16,10 +18,8 @@ These commands must be executed in the console. To do this, open the terminal, p
 ```
 wget https://github.com/GoXLR-on-Linux/goxlr-on-linux/raw/main/install.sh
 sudo chmod +x ./install.sh
-sudo ./install.sh
+./install.sh
 ```
-
-
 
 ## Usage
 If you've set the script to run on startup, everything should work out of the box.
