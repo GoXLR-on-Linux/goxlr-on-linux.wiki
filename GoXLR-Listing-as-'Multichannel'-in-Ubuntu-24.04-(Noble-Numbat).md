@@ -12,4 +12,4 @@ And replace it with:
 		Empty "${var:-__Device}"
 ```
 
-Save the file and exit, then reboot your machine, the GoXLR should come up with the correct split channel configuration.
+Save the file and exit, then reboot your machine, and the GoXLR should come up with the correct split channel configuration.
