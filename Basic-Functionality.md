@@ -1,5 +1,7 @@
 ## Basic Functionality
-The script, as well as the 'Out of the Box' experience only provides a limited subset of the GoXLR's capabilities, the follow is a list of what does and does not work.
+The GoXLR 'Out of the Box' experience only provides a limited subset of the device's functionality. To achieve full functionality please install the [GoXLR Utility](https://github.com/goxlr-on-linux/goxlr-utility) which will allow your GoXLR to behave as it does on Windows.
+
+Below is a list of things which will and wont work if the GoXLR Utility is not in-use.
 
 Working:
 - All of the output and input channels are available (System, Chat, Music, ...)
@@ -13,6 +15,3 @@ Not Working:
 - The Cough Button
 
 In addition, the device must be initialized on Windows using the official GoXLR App in the event it loses power. This can be achieved either via dual-booting, or using a VM pass through.
-
-## The GoXLR Utility
-The developed GoXLR utility can be used to expand the functionality of the GoXLR under Linux to be feature-complete, check out the [utility repository](https://github.com/GoXLR-on-Linux/goxlr-utility/) for details.
