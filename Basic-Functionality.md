@@ -1,4 +1,3 @@
-## Basic Functionality
 The GoXLR 'Out of the Box' experience only provides a limited subset of the device's functionality. To achieve full functionality please install the [GoXLR Utility](https://github.com/goxlr-on-linux/goxlr-utility) which will allow your GoXLR to behave as it does on Windows.
 
 Below is a list of things which will and wont work if the GoXLR Utility is not in-use.
