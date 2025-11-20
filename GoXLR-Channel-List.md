@@ -4,8 +4,8 @@ Below is a list of all the GoXLR channels as they appear on the device.
 ```
 system:capture_1 - Broadcast Mix L
 system:capture_2 - Broadcast Mix R
-system:capture_3 - Chat Mix L
-system:capture_4 - Chat Mix R
+system:capture_3 - Chat Mic Mix L
+system:capture_4 - Chat Mic Mix R
 system:capture_5 - Sampler Capture L
 system:capture_6 - Sampler Capture R
 system:capture_7 - Chat Mic L*
